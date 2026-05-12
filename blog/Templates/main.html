@@ -1,0 +1,13 @@
+{% extends "master.html" %}
+
+{% block title %}
+ My Blog Website
+{% endblock %}
+
+{% block content %}
+ <h1>My Blog Management System</h1>
+
+ <h3>Navigation</h3>
+<p>Check out all our <a href="{% url 'blogs' %}">Blog Posts</a></p>
+<p>View all <a href="{% url 'users' %}">Registered Users</a></p>
+{% endblock %}
